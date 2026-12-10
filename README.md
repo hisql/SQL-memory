@@ -2,7 +2,6 @@
 
 x64 external memory access for windows, done on direct syscalls. no `OpenProcess` / `ReadProcessMemory` calls in the import table, no debug-everything flags, the whole io path goes through ntdll syscall stubs that get resolved at runtime.
 
-kept as a standalone base layer of the Regal project (same code lives over there under `src/ext/mem`), split out here so the memory layer can be tested and extended on its own.
 
 ## layout
 
